@@ -1,0 +1,15 @@
+# Sample subdomain wordlist. Feel free to expand this file.
+www
+mail
+api
+dev
+test
+beta
+blog
+staging
+admin
+support
+cdn
+auth
+portal
+
